@@ -19,3 +19,7 @@ Active-passive disaster recovery for the DevOps platform. Primary: `us-east-1`. 
 ## Skills Demonstrated
 
 `Disaster Recovery` · `Aurora Global DB` · `Velero` · `Route53` · `SRE` · `RTO/RPO`
+
+---
+
+> POC config — destroy when done, see [aws-eks-platform/COST.md](../aws-eks-platform/COST.md)
